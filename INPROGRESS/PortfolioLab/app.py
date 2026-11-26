@@ -4,10 +4,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from flask import Flask, jsonify, redirect, render_template, request, url_for
+from flask import Flask, Response, jsonify, redirect, render_template, request, url_for
 
 from portfolio_lab.analysis import analyse
 from portfolio_lab.data import UnknownTickerError, list_assets, market_info
+from portfolio_lab.guide import render_guide
 from portfolio_lab.live import fetch_to_cache
 from portfolio_lab.optimize import InfeasibleError
 from portfolio_lab.store import PortfolioNotFound, PortfolioStore
@@ -86,6 +87,21 @@ def create_app(portfolio_dir: Path | None = None) -> Flask:
             return jsonify(analyse(payload))
         except (InfeasibleError, UnknownTickerError, ValueError) as exc:
             return jsonify(ok=False, error=str(exc)), 400
+
+    @app.post("/api/guide.pdf")
+    def api_guide():
+        payload = request.get_json(silent=True)
+        if not isinstance(payload, dict):
+            return jsonify(ok=False, error="Send a JSON object."), 400
+        try:
+            pdf, filename = render_guide(payload)
+        except (InfeasibleError, UnknownTickerError, ValueError) as exc:
+            return jsonify(ok=False, error=str(exc)), 400
+        return Response(
+            pdf,
+            mimetype="application/pdf",
+            headers={"Content-Disposition": f'attachment; filename="{filename}"'},
+        )
 
     @app.post("/api/live")
     def api_live():

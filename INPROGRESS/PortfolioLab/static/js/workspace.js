@@ -22,6 +22,7 @@ const PortfolioWorkspace = (() => {
     Chart.defaults.font.family = 'system-ui, "Segoe UI", sans-serif';
     Chart.defaults.color = "#5c6b64";
     document.getElementById("calculate").addEventListener("click", () => calculate());
+    document.getElementById("guide").addEventListener("click", downloadGuide);
     document.getElementById("save").addEventListener("click", save);
     document.getElementById("delete").addEventListener("click", remove);
     document.getElementById("lesson").addEventListener("click", applyLesson);
@@ -624,6 +625,48 @@ const PortfolioWorkspace = (() => {
         },
       },
     });
+  }
+
+  async function downloadGuide() {
+    const button = document.getElementById("guide");
+    button.disabled = true;
+    showError("");
+    setStatus("Preparing the explained guide…");
+    try {
+      const response = await fetch("/api/guide.pdf", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(spec()),
+      });
+      if (!response.ok) {
+        let message = "Could not build the guide.";
+        try {
+          const body = await response.json();
+          message = body.error || message;
+        } catch (parseError) {
+          message = "Could not build the guide.";
+        }
+        throw new Error(message);
+      }
+      const blob = await response.blob();
+      const header = response.headers.get("Content-Disposition") || "";
+      const match = /filename="([^"]+)"/.exec(header);
+      const filename = match ? match[1] : "portfolio-explained-guide.pdf";
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+      setStatus("Guide downloaded. It explains each figure using the inputs on this form.");
+    } catch (error) {
+      setStatus("");
+      showError(error.message);
+    } finally {
+      button.disabled = false;
+    }
   }
 
   async function save() {
