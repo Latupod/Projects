@@ -8,7 +8,8 @@ The main (and ideally only) library I will use is the numpy library to allow me 
 
 My Personal Guide / Walkthrough:
     (I will use this to help guide myself through the process and describe my thoughts as I complete this project)
-    
+    (Please do not take my notes as gospel, all my notes here are from my own memory and not from any formal education in a university module or otherwise. This is all information from my own independant research so there may be errors in some places)
+
     Neural Networks are made of layers
     Layers are made of neurons
     Neurons are a node that complete multiplicaiton processes using an input, weight and bias
@@ -30,7 +31,14 @@ My Personal Guide / Walkthrough:
 
     For this I will use the sigmoid function that squashes all values between the interval of 0 to 1. Other easy alternatives I could have used is ReLu but I have simply chosen sigmoid by personal preference.
 
+    Next after completing a forward pass, we need a backwards pass (backpropogation) so that our network or neurons more specfically can 'learn' and adjust its weights and bias to better predict the correct result.
+    I will be using a binary cross-entropy as a measure of loss here which will be:
+        -(y log x + (1 - y) log(1 - x))
+        for a target y and prediciton x
+    The other thing to consider in backpropogation is the derivative of our sigmoid (as the final goal and to be honest the real problem of a neural network is just one big calculus problem of maximising/ optimising the encodings of our neurons to best make non-linear predictions on an input)
 
+    Since we have chosen our activation function to be sigmoid (z), our derivative to consider is 1 / (1-x)
+    We also need to add a learning rate/step to describe by how much our neurons should be allowed to change (too big a change can overshoot and too little can take too long to learn)
 
 Last Updated: 27/11/2026
 
