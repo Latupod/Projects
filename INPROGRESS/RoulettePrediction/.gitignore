@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+data/videos/
+*.mp4
+*.avi
+Deterministic/Dynamics of Gambling Origins of Randomness in Mechanical Systems 2009.pdf

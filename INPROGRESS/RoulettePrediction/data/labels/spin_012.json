@@ -1,0 +1,13 @@
+{
+  "spin_id": "spin_012",
+  "source_url": "synthetic://one-wheel-session/seed-17",
+  "video": "data/videos/session.mp4",
+  "fps": 60.0,
+  "t_start": 68.44999999999999,
+  "t_exit": 72.90142642810892,
+  "t_rest": 73.91666666666666,
+  "settled_number": 11,
+  "settled_pocket_index": 14,
+  "track_kept": true,
+  "notes": "Ground truth from the local synthetic session, same schema as a hand label."
+}

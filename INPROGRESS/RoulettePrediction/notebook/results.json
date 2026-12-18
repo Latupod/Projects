@@ -1,0 +1,1509 @@
+{
+  "source_url": "synthetic://one-wheel-session/seed-17",
+  "n_spins": 40,
+  "n_kept": 40,
+  "n_dropped": 0,
+  "n_calibration": 20,
+  "n_test": 20,
+  "track_rmse_rad": {
+    "theta": 0.030284225507422526,
+    "phi": 0.029009525328516906
+  },
+  "fitted": {
+    "omega_crit_scale": 1.0129606987001263,
+    "drag_a": 1.9014688918068798,
+    "drag_b": 0.2055223983205317,
+    "tilt": 0.01616369222087073,
+    "tilt_phase": 2.7499884015617644,
+    "cov_scale": 16.0,
+    "kappa": {
+      "level": {
+        "early": 0.4,
+        "mid": 0.4,
+        "pre_drop": 0.4
+      },
+      "drag": {
+        "early": 0.4,
+        "mid": 0.4,
+        "pre_drop": 0.4
+      },
+      "deflectors": {
+        "early": 0.5383841296621459,
+        "mid": 0.4640621206959887,
+        "pre_drop": 2.0499223507843736
+      },
+      "tilt": {
+        "early": 0.5383841296621459,
+        "mid": 0.4640621206959887,
+        "pre_drop": 2.0499223507843736
+      }
+    },
+    "sector_kappa": {
+      "level": {
+        "early": 0.05,
+        "mid": 0.5084157936879365,
+        "pre_drop": 0.05
+      },
+      "drag": {
+        "early": 0.05,
+        "mid": 0.05,
+        "pre_drop": 0.4190652159218311
+      },
+      "deflectors": {
+        "early": 0.7483312324756307,
+        "mid": 0.7483312324756307,
+        "pre_drop": 1.621225953990047
+      },
+      "tilt": {
+        "early": 0.9078859400526762,
+        "mid": 0.7483312324756307,
+        "pre_drop": 1.621225953990047
+      }
+    },
+    "deflector_mean_abs_error_rad": 0.02628761284728809
+  },
+  "cutoffs": {
+    "early": {
+      "uniform": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.6109179126442243,
+        "mean_p_true": 0.02702702702702704,
+        "mean_circular_distance": 8.95,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.15,
+        "mean_points": 0.25,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 2.4,
+        "profit_per_unit_top3": 0.7999999999999999,
+        "log_loss": 3.586616448687767,
+        "mean_p_true": 0.030701754385964914,
+        "mean_circular_distance": 9.85,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.6
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.702302269087892,
+        "mean_p_true": 0.025715926220986764,
+        "mean_circular_distance": 10.35,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.19881002372130752
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.25,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.593134264946523,
+        "mean_p_true": 0.027602049353062375,
+        "mean_circular_distance": 8.1,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 1.3426049961708486
+      },
+      "drag": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.1,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.7326268516463537,
+        "mean_p_true": 0.02509053121935644,
+        "mean_circular_distance": 10.8,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.2980649995151907
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.0,
+        "mean_points": 0.0,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -3.0,
+        "profit_per_unit_top3": -1.0,
+        "log_loss": 3.613374339372233,
+        "mean_p_true": 0.026988268936581905,
+        "mean_circular_distance": 9.1,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "latency_ms": 2.102310018381104
+      },
+      "deflectors": {
+        "n": 20,
+        "top1_hit_rate": 0.1,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.3,
+        "profit_per_spin_straight": 2.6,
+        "profit_per_unit_straight": 2.6,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.7651769552489482,
+        "mean_p_true": 0.025017786298275314,
+        "mean_circular_distance": 10.45,
+        "profit_straight_ci95": [
+          -1.0,
+          8.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 0.22410001256503165
+      },
+      "tilt": {
+        "n": 20,
+        "top1_hit_rate": 0.1,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.3,
+        "profit_per_spin_straight": 2.6,
+        "profit_per_unit_straight": 2.6,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.757720006633015,
+        "mean_p_true": 0.02523471174144874,
+        "mean_circular_distance": 10.3,
+        "profit_straight_ci95": [
+          -1.0,
+          8.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 11.241219996009022
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.2,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.748935428981948,
+        "mean_p_true": 0.02432496433352218,
+        "mean_circular_distance": 10.85,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 0.20185000612400472
+      },
+      "learned": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.676752548910528,
+        "mean_p_true": 0.0299434886507584,
+        "mean_circular_distance": 10.8,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.3743999928701669
+      },
+      "hybrid": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.05,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.963863913867054,
+        "mean_p_true": 0.02484436378040658,
+        "mean_circular_distance": 10.6,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 1.9374849856831133
+      }
+    },
+    "mid": {
+      "uniform": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.6109179126442243,
+        "mean_p_true": 0.02702702702702704,
+        "mean_circular_distance": 8.95,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.15,
+        "mean_points": 0.25,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 2.4,
+        "profit_per_unit_top3": 0.7999999999999999,
+        "log_loss": 3.586616448687767,
+        "mean_p_true": 0.030701754385964914,
+        "mean_circular_distance": 9.85,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.6
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.15,
+        "mean_points": 0.25,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 2.4,
+        "profit_per_unit_top3": 0.7999999999999999,
+        "log_loss": 3.6871090253698156,
+        "mean_p_true": 0.02641770056013254,
+        "mean_circular_distance": 10.05,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.6
+        ],
+        "latency_ms": 0.16557000344619155
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.0,
+        "mean_points": 0.0,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -3.0,
+        "profit_per_unit_top3": -1.0,
+        "log_loss": 3.6369786364656407,
+        "mean_p_true": 0.026384058667116395,
+        "mean_circular_distance": 11.55,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "latency_ms": 1.3417400070466101
+      },
+      "drag": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.2,
+        "mean_points": 0.3,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 4.2,
+        "profit_per_unit_top3": 1.4000000000000001,
+        "log_loss": 3.5601286047579577,
+        "mean_p_true": 0.029654765774090253,
+        "mean_circular_distance": 7.4,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -0.4,
+          3.8
+        ],
+        "latency_ms": 0.2211600251030177
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.1,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.630143886921138,
+        "mean_p_true": 0.02657630185120599,
+        "mean_circular_distance": 10.85,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 2.117639995412901
+      },
+      "deflectors": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.1,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.701690821441416,
+        "mean_p_true": 0.0258942348270561,
+        "mean_circular_distance": 9.95,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.21351499599404633
+      },
+      "tilt": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.1,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.7029193501343656,
+        "mean_p_true": 0.02586162609681015,
+        "mean_circular_distance": 9.95,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 6.549145007738844
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.3,
+        "mean_points": 0.45,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": 7.8,
+        "profit_per_unit_top3": 2.6,
+        "log_loss": 3.5323717290136356,
+        "mean_p_true": 0.030397460613351756,
+        "mean_circular_distance": 6.85,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          0.2,
+          5.0
+        ],
+        "latency_ms": 0.17767000244930387
+      },
+      "learned": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.0,
+        "mean_points": 0.0,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -3.0,
+        "profit_per_unit_top3": -1.0,
+        "log_loss": 3.6678564838513217,
+        "mean_p_true": 0.027557797346397805,
+        "mean_circular_distance": 8.2,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "latency_ms": 0.21497501293197274
+      },
+      "hybrid": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.9203812481181544,
+        "mean_p_true": 0.02656745193458938,
+        "mean_circular_distance": 9.15,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 2.3699850076809525
+      }
+    },
+    "pre_drop": {
+      "uniform": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.6109179126442243,
+        "mean_p_true": 0.02702702702702704,
+        "mean_circular_distance": 8.95,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.15,
+        "mean_points": 0.25,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 2.4,
+        "profit_per_unit_top3": 0.7999999999999999,
+        "log_loss": 3.586616448687767,
+        "mean_p_true": 0.030701754385964914,
+        "mean_circular_distance": 9.85,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.6
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.691434100340003,
+        "mean_p_true": 0.025857845811121077,
+        "mean_circular_distance": 9.8,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.1633250038139522
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.0,
+        "mean_points": 0.0,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -3.0,
+        "profit_per_unit_top3": -1.0,
+        "log_loss": 3.6830672403326554,
+        "mean_p_true": 0.02536672106246869,
+        "mean_circular_distance": 11.3,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "latency_ms": 1.29018000443466
+      },
+      "drag": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.05,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.5933735057445424,
+        "mean_p_true": 0.02837625247195148,
+        "mean_circular_distance": 8.15,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.22010001121088862
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.607866934307027,
+        "mean_p_true": 0.027489437850302605,
+        "mean_circular_distance": 8.6,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 2.094984974246472
+      },
+      "deflectors": {
+        "n": 20,
+        "top1_hit_rate": 0.15,
+        "top3_hit_rate": 0.4,
+        "mean_points": 0.85,
+        "profit_per_spin_straight": 4.4,
+        "profit_per_unit_straight": 4.4,
+        "profit_per_spin_top3": 11.4,
+        "profit_per_unit_top3": 3.8000000000000003,
+        "log_loss": 2.862655431706474,
+        "mean_p_true": 0.068353605325387,
+        "mean_circular_distance": 2.95,
+        "profit_straight_ci95": [
+          -1.0,
+          9.8
+        ],
+        "profit_top3_unit_ci95": [
+          1.4,
+          6.2
+        ],
+        "latency_ms": 0.22527999826706946
+      },
+      "tilt": {
+        "n": 20,
+        "top1_hit_rate": 0.15,
+        "top3_hit_rate": 0.4,
+        "mean_points": 0.85,
+        "profit_per_spin_straight": 4.4,
+        "profit_per_unit_straight": 4.4,
+        "profit_per_spin_top3": 11.4,
+        "profit_per_unit_top3": 3.8000000000000003,
+        "log_loss": 2.8626750453892753,
+        "mean_p_true": 0.06835987057494149,
+        "mean_circular_distance": 2.95,
+        "profit_straight_ci95": [
+          -1.0,
+          9.8
+        ],
+        "profit_top3_unit_ci95": [
+          1.4,
+          6.2
+        ],
+        "latency_ms": 0.9821499930694698
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.05,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.6632354692949356,
+        "mean_p_true": 0.02649813246045284,
+        "mean_circular_distance": 9.3,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.16901499475352466
+      },
+      "learned": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.0,
+        "mean_points": 0.0,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -3.0,
+        "profit_per_unit_top3": -1.0,
+        "log_loss": 3.692572513073247,
+        "mean_p_true": 0.026680414964648774,
+        "mean_circular_distance": 8.6,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "latency_ms": 0.2359100035391748
+      },
+      "hybrid": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.15,
+        "mean_points": 0.3,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": 2.4,
+        "profit_per_unit_top3": 0.7999999999999999,
+        "log_loss": 3.72348571182118,
+        "mean_p_true": 0.03153083854179763,
+        "mean_circular_distance": 7.45,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.6
+        ],
+        "latency_ms": 2.0409550168551505
+      }
+    }
+  },
+  "sector_cutoffs": {
+    "early": {
+      "uniform": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3862943611198906,
+        "mean_p_true": 0.25,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3758711608920877,
+        "mean_p_true": 0.2666666666666667,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "hit_rate": 0.1,
+        "profit_per_spin": -5.65,
+        "profit_per_unit": -0.6108108108108108,
+        "log_loss": 1.3929717723742345,
+        "mean_p_true": 0.24845418601364555,
+        "profit_unit_ci95": [
+          -1.0,
+          -0.02702702702702703
+        ],
+        "latency_ms": 0.19524500821717083
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.35,
+        "profit_per_unit": -0.0374331550802139,
+        "log_loss": 1.3825171351083407,
+        "mean_p_true": 0.25095570620063606,
+        "profit_unit_ci95": [
+          -0.6170719351570415,
+          0.723404255319149
+        ],
+        "latency_ms": 1.1074650043155998
+      },
+      "drag": {
+        "n": 20,
+        "hit_rate": 0.15,
+        "profit_per_spin": -3.75,
+        "profit_per_unit": -0.4098360655737705,
+        "log_loss": 1.3986032071716217,
+        "mean_p_true": 0.24708597400206292,
+        "profit_unit_ci95": [
+          -1.0,
+          0.18697711128650266
+        ],
+        "latency_ms": 0.22942001232877374
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.2,
+        "profit_per_spin": -1.8,
+        "profit_per_unit": -0.2,
+        "log_loss": 1.3877901531808656,
+        "mean_p_true": 0.24963064772205298,
+        "profit_unit_ci95": [
+          -0.8,
+          0.4049999999999727
+        ],
+        "latency_ms": 2.025479997973889
+      },
+      "deflectors": {
+        "n": 20,
+        "hit_rate": 0.2,
+        "profit_per_spin": -2.15,
+        "profit_per_unit": -0.22994652406417113,
+        "log_loss": 1.6602148210141567,
+        "mean_p_true": 0.22077440145408112,
+        "profit_unit_ci95": [
+          -0.8074866310160428,
+          0.5159899749373423
+        ],
+        "latency_ms": 0.2227200020570308
+      },
+      "tilt": {
+        "n": 20,
+        "hit_rate": 0.2,
+        "profit_per_spin": -2.15,
+        "profit_per_unit": -0.22994652406417113,
+        "log_loss": 1.7387135098074389,
+        "mean_p_true": 0.2186883708578884,
+        "profit_unit_ci95": [
+          -0.8074866310160428,
+          0.5159899749373423
+        ],
+        "latency_ms": 11.17544001317583
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "hit_rate": 0.15,
+        "profit_per_spin": -3.85,
+        "profit_per_unit": -0.41621621621621624,
+        "log_loss": 1.397390384890943,
+        "mean_p_true": 0.24737214351747516,
+        "profit_unit_ci95": [
+          -1.0,
+          0.33351063829787136
+        ],
+        "latency_ms": 0.17561998683959246
+      },
+      "learned": {
+        "n": 20,
+        "hit_rate": 0.35,
+        "profit_per_spin": 3.2,
+        "profit_per_unit": 0.3404255319148936,
+        "log_loss": 1.3445816398343253,
+        "mean_p_true": 0.27170312264890256,
+        "profit_unit_ci95": [
+          -0.41935483870967744,
+          1.0842105263157895
+        ],
+        "latency_ms": 0.2633900090586394
+      },
+      "hybrid": {
+        "n": 20,
+        "hit_rate": 0.2,
+        "profit_per_spin": -2.2,
+        "profit_per_unit": -0.23404255319148937,
+        "log_loss": 1.41986416129893,
+        "mean_p_true": 0.25326836813232295,
+        "profit_unit_ci95": [
+          -0.8095238095238095,
+          0.5157894736842106
+        ],
+        "latency_ms": 1.815225020982325
+      }
+    },
+    "mid": {
+      "uniform": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3862943611198906,
+        "mean_p_true": 0.25,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3758711608920877,
+        "mean_p_true": 0.2666666666666667,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "hit_rate": 0.35,
+        "profit_per_spin": 3.45,
+        "profit_per_unit": 0.3770491803278688,
+        "log_loss": 1.523227126484973,
+        "mean_p_true": 0.23834008600110282,
+        "profit_unit_ci95": [
+          -0.4098360655737705,
+          1.1758241758241759
+        ],
+        "latency_ms": 0.21575498976744711
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.1,
+        "profit_per_spin": -5.8,
+        "profit_per_unit": -0.6170212765957447,
+        "log_loss": 1.4109195331984694,
+        "mean_p_true": 0.24450196469691288,
+        "profit_unit_ci95": [
+          -1.0,
+          -0.05263157894736842
+        ],
+        "latency_ms": 1.1677199916448444
+      },
+      "drag": {
+        "n": 20,
+        "hit_rate": 0.35,
+        "profit_per_spin": 3.25,
+        "profit_per_unit": 0.34759358288770054,
+        "log_loss": 1.3746855004251253,
+        "mean_p_true": 0.2530590336498907,
+        "profit_unit_ci95": [
+          -0.41935483870967744,
+          1.1176470588235294
+        ],
+        "latency_ms": 0.2403699967544526
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.05,
+        "profit_per_spin": -7.5,
+        "profit_per_unit": -0.8064516129032258,
+        "log_loss": 1.3880461934819062,
+        "mean_p_true": 0.24957216832564938,
+        "profit_unit_ci95": [
+          -1.0,
+          -0.41621621621621624
+        ],
+        "latency_ms": 2.1176550071686506
+      },
+      "deflectors": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.2,
+        "profit_per_unit": -0.021739130434782608,
+        "log_loss": 1.5398886918430374,
+        "mean_p_true": 0.2439467270868616,
+        "profit_unit_ci95": [
+          -0.6170212765957447,
+          0.7608695652173914
+        ],
+        "latency_ms": 0.25782500742934644
+      },
+      "tilt": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.2,
+        "profit_per_unit": -0.021739130434782608,
+        "log_loss": 1.5415611149295616,
+        "mean_p_true": 0.24365016052054522,
+        "profit_unit_ci95": [
+          -0.6170212765957447,
+          0.7608695652173914
+        ],
+        "latency_ms": 6.471794995013624
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "hit_rate": 0.45,
+        "profit_per_spin": 7.0,
+        "profit_per_unit": 0.7608695652173914,
+        "log_loss": 1.330688926065265,
+        "mean_p_true": 0.2825436755484925,
+        "profit_unit_ci95": [
+          -0.021739130434782608,
+          1.557728337236532
+        ],
+        "latency_ms": 0.2078099874779582
+      },
+      "learned": {
+        "n": 20,
+        "hit_rate": 0.15,
+        "profit_per_spin": -4.1,
+        "profit_per_unit": -0.43157894736842106,
+        "log_loss": 1.3708081672009957,
+        "mean_p_true": 0.25958444994052016,
+        "profit_unit_ci95": [
+          -1.0,
+          0.14893617021276595
+        ],
+        "latency_ms": 0.21540499874390662
+      },
+      "hybrid": {
+        "n": 20,
+        "hit_rate": 0.35,
+        "profit_per_spin": 3.1,
+        "profit_per_unit": 0.3263157894736842,
+        "log_loss": 1.4463536495119205,
+        "mean_p_true": 0.2530449672668883,
+        "profit_unit_ci95": [
+          -0.43157894736842106,
+          1.1424116424116322
+        ],
+        "latency_ms": 1.8366399977821857
+      }
+    },
+    "pre_drop": {
+      "uniform": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3862943611198906,
+        "mean_p_true": 0.25,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "frequency": {
+        "n": 20,
+        "hit_rate": 0.4,
+        "profit_per_spin": 4.4,
+        "profit_per_unit": 0.44,
+        "log_loss": 1.3758711608920877,
+        "mean_p_true": 0.2666666666666667,
+        "profit_unit_ci95": [
+          -0.28,
+          1.16
+        ],
+        "latency_ms": 0.0
+      },
+      "level": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.3,
+        "profit_per_unit": -0.03225806451612903,
+        "log_loss": 1.3927296620091982,
+        "mean_p_true": 0.24854817464878104,
+        "profit_unit_ci95": [
+          -0.802224824355972,
+          0.7421708805579761
+        ],
+        "latency_ms": 0.17847500275820494
+      },
+      "level_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.15,
+        "profit_per_spin": -3.95,
+        "profit_per_unit": -0.42245989304812837,
+        "log_loss": 1.3931500596363846,
+        "mean_p_true": 0.24832847685493445,
+        "profit_unit_ci95": [
+          -1.0,
+          0.16756756756756758
+        ],
+        "latency_ms": 1.235949998954311
+      },
+      "drag": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.2,
+        "profit_per_unit": -0.021739130434782608,
+        "log_loss": 1.3915120810610806,
+        "mean_p_true": 0.25728953690834394,
+        "profit_unit_ci95": [
+          -0.8021978021978022,
+          0.7704918032786885
+        ],
+        "latency_ms": 0.21549499360844493
+      },
+      "drag_uncertainty": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.25,
+        "profit_per_unit": -0.02702702702702703,
+        "log_loss": 1.3924831064934222,
+        "mean_p_true": 0.25239199022680237,
+        "profit_unit_ci95": [
+          -0.8032786885245902,
+          0.7608695652173914
+        ],
+        "latency_ms": 2.048040000954643
+      },
+      "deflectors": {
+        "n": 20,
+        "hit_rate": 0.75,
+        "profit_per_spin": 17.75,
+        "profit_per_unit": 1.9189189189189189,
+        "log_loss": 0.7955243758157181,
+        "mean_p_true": 0.5213191987303035,
+        "profit_unit_ci95": [
+          1.1405405405405404,
+          2.5604395604395602
+        ],
+        "latency_ms": 0.22826999775134027
+      },
+      "tilt": {
+        "n": 20,
+        "hit_rate": 0.75,
+        "profit_per_spin": 17.75,
+        "profit_per_unit": 1.9189189189189189,
+        "log_loss": 0.7955483280180039,
+        "mean_p_true": 0.5213406029932928,
+        "profit_unit_ci95": [
+          1.1405405405405404,
+          2.5604395604395602
+        ],
+        "latency_ms": 0.940479978453368
+      },
+      "level_on_clean_angles": {
+        "n": 20,
+        "hit_rate": 0.25,
+        "profit_per_spin": -0.15,
+        "profit_per_unit": -0.01639344262295082,
+        "log_loss": 1.389373254375759,
+        "mean_p_true": 0.24936357218187893,
+        "profit_unit_ci95": [
+          -0.6108108108108108,
+          0.7704918032786885
+        ],
+        "latency_ms": 0.16404999769292772
+      },
+      "learned": {
+        "n": 20,
+        "hit_rate": 0.1,
+        "profit_per_spin": -6.05,
+        "profit_per_unit": -0.6269430051813472,
+        "log_loss": 1.383055796917126,
+        "mean_p_true": 0.2557610037537207,
+        "profit_unit_ci95": [
+          -1.0,
+          -0.07216494845360824
+        ],
+        "latency_ms": 0.24965500924736264
+      },
+      "hybrid": {
+        "n": 20,
+        "hit_rate": 0.55,
+        "profit_per_spin": 10.35,
+        "profit_per_unit": 1.0952380952380953,
+        "log_loss": 1.0874664523310429,
+        "mean_p_true": 0.36115433408407926,
+        "profit_unit_ci95": [
+          0.3263157894736842,
+          1.872340425531915
+        ],
+        "latency_ms": 2.039255009731278
+      }
+    }
+  },
+  "frame_rate": {
+    "level": {
+      "60": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.691434100340003,
+        "mean_p_true": 0.025857845811121077,
+        "mean_circular_distance": 9.8,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.17644998151808977
+      },
+      "30": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.1,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.7156311539329656,
+        "mean_p_true": 0.025327210157619594,
+        "mean_circular_distance": 10.35,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.16155000193975866
+      },
+      "15": {
+        "n": 20,
+        "top1_hit_rate": 0.05,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": 0.8,
+        "profit_per_unit_straight": 0.8,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.7221490690861976,
+        "mean_p_true": 0.025112290937899,
+        "mean_circular_distance": 10.5,
+        "profit_straight_ci95": [
+          -1.0,
+          4.4
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.21517000859603286
+      }
+    },
+    "drag": {
+      "60": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.05,
+        "mean_points": 0.05,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": -1.2,
+        "profit_per_unit_top3": -0.39999999999999997,
+        "log_loss": 3.5933735057445424,
+        "mean_p_true": 0.02837625247195148,
+        "mean_circular_distance": 8.15,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          0.8
+        ],
+        "latency_ms": 0.22733500809408724
+      },
+      "30": {
+        "n": 20,
+        "top1_hit_rate": 0.0,
+        "top3_hit_rate": 0.1,
+        "mean_points": 0.15,
+        "profit_per_spin_straight": -1.0,
+        "profit_per_unit_straight": -1.0,
+        "profit_per_spin_top3": 0.6,
+        "profit_per_unit_top3": 0.19999999999999998,
+        "log_loss": 3.6137097614690274,
+        "mean_p_true": 0.0278199623637407,
+        "mean_circular_distance": 8.45,
+        "profit_straight_ci95": [
+          -1.0,
+          -1.0
+        ],
+        "profit_top3_unit_ci95": [
+          -1.0,
+          2.0
+        ],
+        "latency_ms": 0.2349149901419878
+      },
+      "15": {
+        "n": 20,
+        "top1_hit_rate": 0.1,
+        "top3_hit_rate": 0.2,
+        "mean_points": 0.45,
+        "profit_per_spin_straight": 2.6,
+        "profit_per_unit_straight": 2.6,
+        "profit_per_spin_top3": 4.2,
+        "profit_per_unit_top3": 1.4000000000000001,
+        "log_loss": 3.5938781584533834,
+        "mean_p_true": 0.028533621976265144,
+        "mean_circular_distance": 7.95,
+        "profit_straight_ci95": [
+          -1.0,
+          8.0
+        ],
+        "profit_top3_unit_ci95": [
+          -0.4,
+          3.8
+        ],
+        "latency_ms": 0.21994499256834388
+      }
+    },
+    "deflectors": {
+      "60": {
+        "n": 20,
+        "top1_hit_rate": 0.15,
+        "top3_hit_rate": 0.4,
+        "mean_points": 0.85,
+        "profit_per_spin_straight": 4.4,
+        "profit_per_unit_straight": 4.4,
+        "profit_per_spin_top3": 11.4,
+        "profit_per_unit_top3": 3.8000000000000003,
+        "log_loss": 2.862655431706474,
+        "mean_p_true": 0.068353605325387,
+        "mean_circular_distance": 2.95,
+        "profit_straight_ci95": [
+          -1.0,
+          9.8
+        ],
+        "profit_top3_unit_ci95": [
+          1.4,
+          6.2
+        ],
+        "latency_ms": 0.21875500096939504
+      },
+      "30": {
+        "n": 20,
+        "top1_hit_rate": 0.15,
+        "top3_hit_rate": 0.35,
+        "mean_points": 0.65,
+        "profit_per_spin_straight": 4.4,
+        "profit_per_unit_straight": 4.4,
+        "profit_per_spin_top3": 9.6,
+        "profit_per_unit_top3": 3.1999999999999997,
+        "log_loss": 3.1187267213518703,
+        "mean_p_true": 0.06220849262966053,
+        "mean_circular_distance": 3.85,
+        "profit_straight_ci95": [
+          -1.0,
+          9.8
+        ],
+        "profit_top3_unit_ci95": [
+          0.8,
+          5.6
+        ],
+        "latency_ms": 0.22858999436721206
+      },
+      "15": {
+        "n": 20,
+        "top1_hit_rate": 0.15,
+        "top3_hit_rate": 0.25,
+        "mean_points": 0.55,
+        "profit_per_spin_straight": 4.4,
+        "profit_per_unit_straight": 4.4,
+        "profit_per_spin_top3": 6.0,
+        "profit_per_unit_top3": 2.0,
+        "log_loss": 3.5587973027865365,
+        "mean_p_true": 0.04874900816826665,
+        "mean_circular_distance": 5.55,
+        "profit_straight_ci95": [
+          -1.0,
+          9.8
+        ],
+        "profit_top3_unit_ci95": [
+          -0.4,
+          4.4
+        ],
+        "latency_ms": 0.22313000517897308
+      }
+    }
+  },
+  "learning_curve": [
+    {
+      "n_train_spins": 20,
+      "profit_per_unit_straight": 0.8,
+      "log_loss": 3.5915054279494725,
+      "top3_hit_rate": 0.15
+    },
+    {
+      "n_train_spins": 40,
+      "profit_per_unit_straight": 0.8,
+      "log_loss": 3.8293623404110924,
+      "top3_hit_rate": 0.05
+    },
+    {
+      "n_train_spins": 80,
+      "profit_per_unit_straight": -1.0,
+      "log_loss": 3.909693406357813,
+      "top3_hit_rate": 0.1
+    },
+    {
+      "n_train_spins": 160,
+      "profit_per_unit_straight": -1.0,
+      "log_loss": 3.7165937205501827,
+      "top3_hit_rate": 0.0
+    }
+  ],
+  "parameter_counts": {
+    "learned": 4309,
+    "hybrid": 2853,
+    "learned_sector": 3220,
+    "hybrid_sector": 708,
+    "physics_scalars": 14
+  },
+  "device": "cpu",
+  "example_top3": {
+    "spin_id": "spin_020",
+    "cutoff": "early",
+    "settled_number": 17,
+    "top3": [
+      [
+        3,
+        0.03871085617415518
+      ],
+      [
+        35,
+        0.03868360047916687
+      ],
+      [
+        26,
+        0.038296139090137106
+      ]
+    ],
+    "sector": 3,
+    "sector_probability": 0.26176048808036145,
+    "sector_numbers": [
+      22,
+      18,
+      29,
+      7,
+      28,
+      12,
+      35,
+      3,
+      26
+    ]
+  },
+  "still": "Example still: an ellipse and two peaks were drawn. Visual check shows the ellipse shifted off this wheel and the ball mark off the ball. The still is not scored. Overlay: notebook/figures/sample_still_overlay.jpg."
+}

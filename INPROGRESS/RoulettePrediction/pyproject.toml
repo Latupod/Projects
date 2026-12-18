@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roulette-pred"
+version = "0.1.0"
+description = "Offline comparison of physics and learned roulette predictors."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "opencv-python>=4.8",
+  "torch>=2.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
